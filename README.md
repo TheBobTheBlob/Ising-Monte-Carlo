@@ -21,17 +21,17 @@ To find the critical temperature, we use the change of different state variables
 
 - `ising.py` contains the implementation of the Ising model itself, a function that runs a simulation, and several helper functions for simulations
 - `simulate_temperature.py` runs simulations across a range of temperatures
-- `plot_temperature.py` plots the energy, specific heat, magnetization, and susceptibility versus energy
+- `plot_temperature.py` plots the energy, specific heat, magnetisation, and susceptibility versus temperature
 
 > [!TIP]
 > `simulate_temperature.py` and `plot_temperature.py` save/use data from a file called `temperature_results.txt`
 
-Beyond this, we also ran this process across a range of lattice sizes to find the values of some of the exponents of the Ising model using the power-law relation between the exponentials and the size of the lattice.
+Beyond this, we also ran this process across a range of lattice sizes to find the values of some of the exponents of the Ising model using the power-law relation between the exponents and the size of the lattice.
 
 - `simulate_exponent.py` runs simulations across a range of temperatures at different lattice sizes
-- `plot_exponent.py` plots data as well a line of best fit of specific heat and susceptibility versus size
+- `plot_exponent.py` plots data as well as a line of best fit of specific heat and susceptibility versus size
 - `plot_single.py` plots the energy vs iterations of a single simulation at a given temperature
-- `animate.py` creates an animation of the Ising model lattice as it goes its iterations and saves it as an mp4
+- `animate.py` creates an animation of the Ising model lattice as it goes through its iterations and saves it as an mp4
 
 > [!TIP]
 > `simulate_exponent.py` and `plot_exponent.py` save/use data from a file called `exponent_results.txt`
